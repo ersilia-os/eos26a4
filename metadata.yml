@@ -38,7 +38,7 @@ Source Code: https://github.com/ersilia-os/lazy-chemvis
 License: GPL-3.0-or-later
 Contributor: Marina18
 Incorporation Date: '2026-03-23'
-Last Packaging Date: '2026-11-19'
+Last Packaging Date: '2026-12-02'
 Release: v2.0.0
 S3: https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos26a4.zip
 DockerHub: https://hub.docker.com/r/ersiliaos/eos26a4
@@ -48,9 +48,9 @@ Docker Architecture:
 Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos26a4_v2.sif
 Model Size: 397.0
 Environment Size: 1224.0
-Image Size: 1982.1
-Computational Performance 1: 30.87
-Computational Performance 2: 21.32
-Computational Performance 3: 27.6
-Computational Performance 4: 113.77
-Computational Performance 5: 500.33
+Image Size: 470.31
+Computational Performance 1: 28.58
+Computational Performance 2: 18.56
+Computational Performance 3: 18.41
+Computational Performance 4: 42.02
+Computational Performance 5: 154.5
