@@ -46,8 +46,8 @@ Docker Architecture:
   - AMD64
   - ARM64
 Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos26a4_v2.sif
-Model Size: 307.0
-Environment Size: 2060.0
+Model Size: 397.0
+Environment Size: 1224.0
 Image Size: 1982.1
 Computational Performance 1: 30.87
 Computational Performance 2: 21.32
