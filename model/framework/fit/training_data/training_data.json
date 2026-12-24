@@ -4,7 +4,7 @@
   "task": "Representation",
   "subtask": "Projection",
   "status": "pointers_only",
-  "caveat": "The exact list of 715,818 molecules is not in a public Ersilia repository. The COCONUT release it was made from, February 2026, has 715,822 molecules and can still be downloaded.",
+  "caveat": "Fitted on 715,818 of the 715,822 molecules of COCONUT (February 2026), after salts were removed and charges neutralised. No public copy of that cleaned list was found. Coordinates show where a molecule falls relative to this set, not a property.",
   "licence_note": "COCONUT is released under CC0.",
   "label_origin": "none",
   "negatives": "none",
@@ -19,14 +19,14 @@
       "n_compounds": 715818,
       "label_type": "none",
       "reason_code": "public_dataset",
-      "reason": "CC0 and small enough to store, but the list used for the fit has not been uploaded.",
+      "reason": "Public file of 245 MB, so it is linked.",
       "dataset_url": "https://coconut.s3.uni-jena.de/prod/downloads/2026-02/coconut_csv-02-2026.zip",
       "data_license": "CC0-1.0",
       "data_license_source": "https://coconut.naturalproducts.net/download",
       "data_license_basis": "database-terms",
       "evidence": "model/checkpoints/tmap/ref_coords.npy has 715,818 rows; src/default.py in ersilia-os/lazy-chemvis-paper gives the same number for Coconut_715K.csv; scripts/library_processing/README.md in ersilia-os/ai2050-compute-fund names the source file. The zip file was downloaded and counted on 2026-12-24.",
       "confidence": "high",
-      "note": "PCA, UMAP, t-SNE and TMAP maps were fitted on this set. The UMAP and t-SNE outputs come from XGBoost models trained to predict the map coordinates. Refitted with lazychemvis 1.4.0 on 2 December 2026."
+      "note": "PCA, UMAP, t-SNE and TMAP maps were fitted on this set. The UMAP and t-SNE outputs come from XGBoost models trained to predict the map coordinates. Refitted with lazychemvis 1.4.0 on 2 December 2026. t-SNE was fitted on CheMeleon embeddings (eos9o72) and UMAP on CLAMP embeddings (eos3l5f); the served model runs neither network."
     }
   ],
   "migration": {
